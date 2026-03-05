@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepikadevi M — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">D<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="About">About</a></li>
+      <li><a href="#skills" data-text="Skills">Skills</a></li>
+      <li><a href="#projects" data-text="Projects">Projects</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">DESIGN</div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="dot"></span> Available for freelance work
+      </div>
+      <h1 class="hero-heading reveal-up">
+        Hi, I'm<br />
+        <em>Deepikadevi</em>
+      </h1>
+      <div class="hero-role reveal-up">
+        <span class="role-line"></span>
+        <span>UI/UX Designer</span>
+        <span class="role-line"></span>
+      </div>
+      <p class="hero-tagline reveal-up">
+        Designing simple, user-friendly and modern<br class="desktop-br" /> digital experiences.
+      </p>
+      <div class="hero-buttons reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#" class="btn btn-ghost" download>
+          <span>Download Resume</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v7M5 7l3 3 3-3M3 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats reveal-up">
+      <div class="stat">
+        <span class="stat-num">3+</span>
+        <span class="stat-label">months Learning</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">5+</span>
+        <span class="stat-label">Tools Mastered</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Projects Done</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">01</span>
+        <span>About Me</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-right">
+          <h2 class="section-heading">Crafting experiences<br /><em>that feel right.</em></h2>
+          <p class="about-bio">
+            Motivated and creative aspiring UI/UX Designer currently pursuing B.Sc Information Technology. Interested in designing simple, user-friendly, and attractive interfaces. Skilled in basic UI/UX design and frontend development. Eager to learn new tools and grow as a UI/UX professional.
+          </p>
+
+          <div class="education-list">
+            <h3 class="sub-heading">Education</h3>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <span class="edu-degree">B.Sc Information Technology</span>
+                <span class="edu-year">2023 – 2026</span>
+                <p class="edu-school">Nadar Mahajana Sangam S. Vellaichamy Nadar College, Madurai</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <span class="edu-degree">Higher Secondary (12th)</span>
+                <p class="edu-school">Sacred Heart Girls Higher Secondary School, Srivilliputhur</p>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div>
+                <span class="edu-degree">SSLC (10th)</span>
+                <p class="edu-school">Sacred Heart Girls Higher Secondary School, Srivilliputhur</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">02</span>
+        <span>Skills & Tools</span>
+      </div>
+      <h2 class="section-heading center reveal-up">What I bring<br /><em>to the table.</em></h2>
+
+      <div class="skills-grid">
+        <!-- UI Design -->
+        <div class="skill-card reveal-up" data-delay="0">
+          <div class="skill-card-icon">◈</div>
+          <h3>UI Design</h3>
+          <ul class="skill-list">
+            <li>
+              <div class="skill-item-row">
+                <span>Layout Design</span><span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </li>
+            <li>
+              <div class="skill-item-row">
+                <span>Colour Theory</span><span class="skill-pct">82%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </li>
+            <li>
+              <div class="skill-item-row">
+                <span>Typography</span><span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </li>
+            <li>
+              <div class="skill-item-row">
+                <span>Mobile App Design</span><span class="skill-pct">78%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- UX Design -->
+        <div class="skill-card reveal-up" data-delay="100">
+          <div class="skill-card-icon">◇</div>
+          <h3>UX Design</h3>
+          <ul class="skill-list">
+            <li>
+              <div class="skill-item-row">
+                <span>User Flow Creation</span><span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </li>
+            <li>
+              <div class="skill-item-row">
+                <span>Wireframing</span><span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </li>
+            <li>
+              <div class="skill-item-row">
+                <span>Prototyping</span><span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card tools-card reveal-up" data-delay="200">
+          <div class="skill-card-icon">⬡</div>
+          <h3>Tools</h3>
+          <div class="tools-grid">
+            <div class="tool-pill">
+              <span class="tool-icon">◆</span> Figma
+            </div>
+            <div class="tool-pill">
+              <span class="tool-icon">◆</span> Adobe XD
+            </div>
+            <div class="tool-pill">
+              <span class="tool-icon">◆</span> Canva
+            </div>
+            <div class="tool-pill">
+              <span class="tool-icon">◆</span> VS Code
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">03</span>
+        <span>Projects</span>
+      </div>
+      <h2 class="section-heading reveal-up">Selected<br /><em>work.</em></h2>
+
+      <div class="projects-grid">
+        <div class="project-card reveal-up">
+          <div class="project-img">
+            <div class="project-img-inner">
+              <div class="project-mockup">
+                <div class="mockup-screen">
+                  <div class="mockup-header">
+                    <div class="mockup-dot"></div>
+                    <div class="mockup-dot"></div>
+                    <div class="mockup-dot"></div>
+                  </div>
+                  <div class="mockup-body">
+                    <div class="mockup-watch">⌚</div>
+                    <div class="mockup-lines">
+                      <div class="mline w80"></div>
+                      <div class="mline w60"></div>
+                      <div class="mline w40 accent-line"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-tag">UI/UX Design</span>
+              <span class="project-tag">Frontend Dev</span>
+            </div>
+            <h3 class="project-title">Ticksy — Watch Buying Application</h3>
+            <p class="project-desc">
+              Designed a modern and user-friendly watch shopping application. Created a clean and simple UI layout focusing on typography, color balance, and user experience. Developed the frontend using HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-tech">
+              <span>Figma</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Placeholder card -->
+        <div class="project-card project-card-more reveal-up">
+          <div class="more-inner">
+            <div class="more-icon">✦</div>
+            <p>More projects<br />coming soon.</p>
+            <span class="more-sub">Currently crafting new work</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal-up">
+        <span class="label-num">04</span>
+        <span>Contact</span>
+      </div>
+      <h2 class="section-heading center reveal-up">Let's create something<br /><em>great together.</em></h2>
+      <p class="contact-sub reveal-up">Have a project in mind? I'd love to hear about it.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012.03 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918428477975" class="contact-value">+91 84284 77975</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:mdeepikadevi2006@gmail.com" class="contact-value">mdeepikadevi2006@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Srivilliputhur, Tamil Nadu, India</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">D<span class="accent">.</span></div>
+      <p class="footer-copy">© 2026 Deepikadevi M | UI/UX Designer</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Behance">Be</a>
+        <a href="#" aria-label="Dribbble">Dr</a>
+        <a href="#" aria-label="LinkedIn">Li</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4 9l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
